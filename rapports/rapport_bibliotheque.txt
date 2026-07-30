@@ -1,0 +1,25 @@
+===== RAPPORT DE LA BIBLIOTHÈQUE =====
+
+Nombre total de documents : 15
+Nombre de livres : 7
+Nombre de magazines : 4
+Nombre de journaux : 4
+Documents jamais empruntés : 1
+Document le plus emprunté : La Presse avec 22 emprunts
+
+===== LISTE DES DOCUMENTS =====
+Livre : Java pour débutants - Martin
+Livre : Programmation Java - Sophie
+Livre : Structures de données - Ali
+Magazine : Science Aujourd'hui - Québec Média
+Magazine : Tech Magazine - OpenTech
+Journal : Le Monde - France
+Journal : La Presse - Montréal
+Livre : Design Patterns - Gamma
+Livre : Python Facile - Jean
+Magazine : Informatique+ - TechMedia
+Journal : Le Devoir - Québec
+Livre : Base de données - Ahmed
+Magazine : National Geo - NG
+Journal : Le Soleil - Québec
+Livre : Algorithmes - Robert

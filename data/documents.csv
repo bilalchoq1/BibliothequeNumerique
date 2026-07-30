@@ -1,0 +1,16 @@
+id,type,titre,auteur,annee,disponible,emprunts
+L001,Livre,Java pour débutants,Martin,2022,true,2
+L002,Livre,Programmation Java,Sophie,2021,true,4
+L003,Livre,Structures de données,Ali,2020,false,7
+M001,Magazine,Science Aujourd'hui,Québec Média,2024,true,1
+M002,Magazine,Tech Magazine,OpenTech,2023,true,3
+J001,Journal,Le Monde,France,2024,true,15
+J002,Journal,La Presse,Montréal,2024,false,22
+L004,Livre,Design Patterns,Gamma,2019,true,5
+L005,Livre,Python Facile,Jean,2023,true,0
+M003,Magazine,Informatique+,TechMedia,2022,true,2
+J003,Journal,Le Devoir,Québec,2024,true,8
+L006,Livre,Base de données,Ahmed,2021,false,6
+M004,Magazine,National Geo,NG,2023,true,9
+J004,Journal,Le Soleil,Québec,2024,true,12
+L007,Livre,Algorithmes,Robert,2022,true,1
